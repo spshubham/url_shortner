@@ -1,0 +1,20 @@
+{
+  "name": "simple-url-shortener",
+  "version": "1.0.0",
+  "description": "A very simple URL shortener in Node.js.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "url-shortener",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
